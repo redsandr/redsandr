@@ -5,71 +5,59 @@
   </picture>
 </p>
 
-<p align="center">
-  <b>Building grounded AI systems for financial decision intelligence.</b>
-</p>
+<p align="center"><strong>Applied AI for finance, accounting and decision-making.</strong></p>
 
 <p align="center">
-  <a href="https://fskill-umber.vercel.app">fskill</a> ·
-  <a href="https://rag-variance-explainer.vercel.app">RAG Variance Explainer</a> ·
-  <a href="https://github.com/redsandr/cognifi">Cognifi</a> ·
+  <a href="https://github.com/redsandr/fskill">fskill</a> ·
+  <a href="https://rag-variance-explainer.vercel.app">RAG demo</a> ·
+  <a href="https://github.com/redsandr/rihhadatul-aimi-portfolio">Portfolio</a> ·
   <a href="mailto:aimirihad@gmail.com">Email</a>
 </p>
 
----
+I’m Rihhadatul Aimi (Sebas), an independent researcher working at the intersection of finance, AI engineering and behavioral science. I build systems that connect financial questions to verifiable evidence, with an emphasis on accounting workflows, agent reliability and Indonesian investor behavior.
 
-## Featured Project
+## Current focus — fskill
 
-### <a href="https://github.com/redsandr/fskill"><code>fskill</code></a>
+**[fskill](https://github.com/redsandr/fskill)** is an open-source finance skill for AI agents including Claude Code, Codex and ChatGPT. It helps finance teams investigate ledger discrepancies, reconcile reports, validate migrations and prepare financial close work.
 
-**A finance skill for AI agents: every figure traces to its source row, and no correction changes your books until you approve it.**
+- Deterministic Python checks connect reported figures to source files, sheets and rows.
+- Evidence sheets and run logs support review, while correction previews are tested before an operator approves and applies them.
+- Askboss gives users control over the scope and completion of multi-step finance tasks.
+- Current engineering work focuses on large-file performance, agent evaluation, reliable evidence completion and token efficiency.
 
-| Metric | Value |
-|--------|-------|
-| Version | **1.3.1** |
-| Licence | **MIT** |
-| Automated tests | **182** passing |
-| Agents supported | **79**, plus zip uploads for ChatGPT and Claude apps |
+| Selected engineering results (v2.2.0) | Before | After |
+| --- | ---: | ---: |
+| Inventory, 2 × 5,000 rows | 4.7 s | 2.0 s |
+| CSV search, 500,000 rows — peak memory | ~282 MiB | ~29 MiB |
 
-**What makes it different:** The checks are scripts, not reminders. A correction is proven with a simulation before you see it, and the source files are fingerprinted, so any change you did not approve is detected. The method was built and tested on cases made from real finance work, with every name and amount replaced.
+Benchmarks use fictional data. Results describe individual checks. End-to-end agent efficiency is still under evaluation.
 
-> `Python · openpyxl · evidence sheets · correction previews · Markdown skill for Claude Code, Codex and others`
+[Repository](https://github.com/redsandr/fskill) · [Interactive showcase](https://fskill-umber.vercel.app) · [Release history](https://github.com/redsandr/fskill/blob/main/docs/release-history.md) · [Evaluation results](https://github.com/redsandr/fskill/blob/main/evals/RESULTS.md)
 
----
+## Selected research projects
 
-## Featured Project
+### [RAG Variance Explainer](https://github.com/redsandr/rag-variance-explainer)
 
-### <a href="https://github.com/redsandr/rag-variance-explainer"><code>rag-variance-explainer</code></a>
+A retrieval-augmented generation system that explains movements in financial metrics using SEC 10-K and 10-Q filings, with page-level citations. The retrieval pipeline combines query expansion and cross-encoder reranking across four sectors.
 
-**A multi-sector financial RAG pipeline that answers "why did this metric move?" from real SEC 10-K/10-Q filings, with every claim cited to the exact page.**
+**Reported evaluation:** Recall@10 0.81 · MRR 0.54 · strict faithfulness 74.24% (restaurant evaluation) · 56 filings from 7 companies.
 
-| Metric | Value |
-|--------|-------|
-| recall@10 | **0.81** |
-| MRR | **0.54** |
-| Faithfulness (restaurant) | **74.24%** strict |
-| Companies indexed | **7** (4 sectors) |
-| Chunks / Filings | **1,079 / 56** |
-| Retrieval gaps | **0** |
+[Code and experiments](https://github.com/redsandr/rag-variance-explainer) · [Live demo](https://rag-variance-explainer.vercel.app)
 
-**What makes it different:** Most RAG demos work on one domain. This one was built and tested to generalize across restaurant, retail, healthcare, and energy, with zero per-sector tuning. Full ablation study, LLM-as-judge eval, and 40 passing tests in CI.
+### [Cognifi](https://github.com/redsandr/cognifi)
 
-> `local RAG pipeline · cross-encoder re-ranking · query expansion · Qwen2.5-7B-Instruct · ChromaDB · Streamlit · Next.js`
+A rule-based NLP system for identifying cognitive biases in Indonesian retail investor text, including FOMO, loss aversion and confirmation bias. The project's evaluation reports 94.7% accuracy.
 
----
+[Research and code](https://github.com/redsandr/cognifi)
 
-## All Projects
+## Other work
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**fskill**](https://github.com/redsandr/fskill) | Finance skill for AI agents: traceable checks, journal corrections and evidence sheets | Python, Markdown skill |
-| [**RAG Variance Explainer**](https://github.com/redsandr/rag-variance-explainer) | Multi-sector financial RAG: ask why a metric changed, get a sourced answer | Python, ChromaDB, llama.cpp, Streamlit, Next.js |
-| [**Cognifi**](https://github.com/redsandr/cognifi) | Rule-based NLP for real-time cognitive bias detection in Indonesian investor text. 94.7% accuracy (+18.3pp over Gemini 3 Flash) | Python, NLP |
-| [**Sebastianisme**](https://github.com/redsandr/Sebastianisme) | A thinking framework: challenging objective reality, rejecting dogma and systemic bias | — |
-| [**fskill showcase**](https://fskill-umber.vercel.app) | Interactive site for fskill: see a finance check from source row to approved correction | Next.js |
+| Project | Description |
+| --- | --- |
+| [fskill-showcase](https://github.com/redsandr/fskill-showcase) | An interactive guide to finance checks, evidence and correction previews. |
+| [Portfolio](https://github.com/redsandr/rihhadatul-aimi-portfolio) | Personal portfolio and project overview. |
+| [Sebastianisme](https://github.com/redsandr/Sebastianisme) | An exploration of objective reality, reasoning and systemic bias. |
 
----
+## Methods & tools
 
-## Tooling
-
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
+Python · pandas · NumPy · openpyxl · scikit-learn · NLP · RAG · agent evaluations · Streamlit · Next.js
