@@ -12,4 +12,4 @@ I build AI systems for finance, accounting, and decision-making.
 
 </details>
 
-[Portfolio](https://github.com/redsandr/rihhadatul-aimi-portfolio) · [Email](mailto:aimirihad@gmail.com)
+[Portfolio](https://rihhadatul-aimi-portfolio.vercel.app) · [Email](mailto:aimirihad@gmail.com)
